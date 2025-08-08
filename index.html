@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zawadi Travellers - Authentic Kenyan Safari Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        savannah: '#8B4513',
+                        amber: '#D4AF37',
+                        earth: '#A0522D',
+                        grass: '#228B22',
+                        sky: '#87CEEB',
+                        sunset: '#FF6B35'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-amber-50 overflow-x-hidden">
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-sm shadow-lg fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <i class="fas fa-lion text-3xl text-white mr-3"></i>
+                    <h1 class="text-2xl font-bold text-white">Zawadi Travellers</h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-white hover:text-amber transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-white hover:text-amber transition-colors font-medium">About Us</a>
+                    <a href="#safaris" class="text-white hover:text-amber transition-colors font-medium">Our Camp</a>
+                    <a href="#vehicles" class="text-white hover:text-amber transition-colors font-medium">Vehicles</a>
+                    <a href="#packages" class="text-white hover:text-amber transition-colors font-medium">Bookings</a>
+                    <a href="#testimonials" class="text-white hover:text-amber transition-colors font-medium">Testimonials</a>
+                    <a href="#faqs" class="text-white hover:text-amber transition-colors font-medium">FAQs</a>
+                    <a href="#contact" class="text-white hover:text-amber transition-colors font-medium">Contact</a>
+                </nav>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl text-white"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="md:hidden hidden bg-black/95 backdrop-blur-sm border-t border-amber/20">
+                <div class="container mx-auto px-6 py-4 space-y-4">
+                    <a href="#home" class="block text-white hover:text-amber transition-colors">Home</a>
+                    <a href="#about" class="block text-white hover:text-amber transition-colors">About Us</a>
+                    <a href="#safaris" class="block text-white hover:text-amber transition-colors">Our Camp</a>
+                    <a href="#vehicles" class="block text-white hover:text-amber transition-colors">Vehicles</a>
+                    <a href="#packages" class="block text-white hover:text-amber transition-colors">Bookings</a>
+                    <a href="#testimonials" class="block text-white hover:text-amber transition-colors">Testimonials</a>
+                    <a href="#faqs" class="block text-white hover:text-amber transition-colors">FAQs</a>
+                    <a href="#contact" class="block text-white hover:text-amber transition-colors">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-0 min-h-screen flex items-center justify-center relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1549366021-9f761d450615?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            <div class="absolute inset-0 bg-black/70"></div>
+        </div>
+        <div class="relative z-10 w-full">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between min-h-screen">
+                <div class="md:w-2/3 flex flex-col justify-center items-start py-24">
+                    <h1 class="text-5xl md:text-6xl font-extrabold mb-6 text-white drop-shadow-lg">
+                        Experience the Magic of <span class="text-amber font-extrabold">Kenya</span>
+                    </h1>
+                    <p class="text-xl mb-4 text-white font-medium drop-shadow">
+                        Embark on unforgettable safaris through the vast savannah, witness the Great Migration, and immerse yourself in the rich culture of the Maasai people. Your African adventure awaits.
+                    </p>
+                    <p class="text-lg mb-6 text-amber-200 font-semibold">Your gateway to unforgettable Kenyan safaris.</p>
+                    <ul class="mb-8 flex flex-wrap gap-4 text-white text-base font-medium">
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-amber"></i> Big Five Safaris</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-amber"></i> Maasai Culture</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-amber"></i> Luxury Camps</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-amber"></i> Custom Itineraries</li>
+                    </ul>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#packages" class="bg-amber text-black px-8 py-4 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-lg">Explore Packages</a>
+                        <a href="#contact" class="bg-white/90 text-black px-8 py-4 rounded-lg font-bold hover:bg-amber hover:text-black transition-colors shadow-lg border-2 border-amber text-lg">Book Your Safari</a>
+                    </div>
+                </div>
+                <div class="md:w-1/3 flex justify-center items-center mt-12 md:mt-0">
+                    <div class="bg-white/80 backdrop-blur-lg rounded-2xl p-10 border border-amber/30 shadow-lg max-w-md w-full">
+                        <h3 class="text-2xl font-bold mb-2 text-black text-center">Ready for Adventure?</h3>
+                        <p class="text-black text-center mb-4">Join thousands of satisfied travelers</p>
+                        <ul class="text-black text-base space-y-1">
+                            <li><i class="fas fa-user-check text-amber mr-2"></i> Expert Local Guides</li>
+                            <li><i class="fas fa-suitcase-rolling text-amber mr-2"></i> All-Inclusive Packages</li>
+                            <li><i class="fas fa-headset text-amber mr-2"></i> 24/7 Support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Trust Indicators Section -->
+    <section class="py-12 bg-gradient-to-br from-amber-50 via-white to-amber-100">
+        <div class="container mx-auto px-6">
+            <!-- Trust Indicators (marquee, no overflow) -->
+            <div class="w-full flex flex-col items-center">
+                <div id="trust-marquee-container" class="w-full bg-white/90 rounded-xl md:rounded-none shadow border-t border-b border-amber/20 py-3 px-2 overflow-x-hidden relative max-w-7xl mx-auto">
+                    <div id="trust-marquee-track" class="flex flex-nowrap items-center gap-6 md:gap-10 min-w-max px-2 md:px-0 whitespace-nowrap">
+                        <span class="font-semibold text-black flex items-center gap-2 text-sm md:text-lg flex-shrink-0 whitespace-nowrap">
+                            <i class="fas fa-star text-amber-500"></i>
+                            <span class="ml-1 md:ml-2 text-black font-semibold text-xs md:text-base whitespace-nowrap">4.8/5 (1,200+ reviews)</span>
+                        </span>
+                        <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">TripAdvisor</span>
+                        <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">Google</span>
+                        <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">SafariBookings</span>
+                        <div class="flex items-center gap-1 md:gap-2 flex-shrink-0 whitespace-nowrap">
+                            <svg class="h-5 w-5 md:h-8 md:w-8" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#34E0A1"/><ellipse cx="11.5" cy="16.5" rx="5.5" ry="4.5" fill="#fff"/><ellipse cx="20.5" cy="16.5" rx="5.5" ry="4.5" fill="#fff"/><circle cx="11.5" cy="16.5" r="2" fill="#34E0A1"/><circle cx="20.5" cy="16.5" r="2" fill="#34E0A1"/></svg>
+                            <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">TripAdvisor</span>
+                        </div>
+                        <div class="flex items-center gap-1 md:gap-2 flex-shrink-0 whitespace-nowrap">
+                            <svg class="h-5 w-5 md:h-8 md:w-8" viewBox="0 0 48 48"><g><circle fill="#fff" cx="24" cy="24" r="24"/><path fill="#4285F4" d="M34.6 24.2c0-.7-.1-1.4-.2-2H24v4.1h6c-.3 1.5-1.4 2.7-2.9 3.5v2.9h4.7c2.7-2.5 4.3-6.1 4.3-10.5z"/><path fill="#34A853" d="M24 36c3.6 0 6.6-1.2 8.8-3.2l-4.7-2.9c-1.3.9-3 1.4-4.1 1.4-3.2 0-5.9-2.1-6.8-5h-4.8v3.1C15.2 33.8 19.3 36 24 36z"/><path fill="#FBBC05" d="M17.2 26.3c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2v-3.1h-4.8C11.5 21.2 11 22.5 11 24s.5 2.8 1.4 4.1l4.8-3.1z"/><path fill="#EA4335" d="M24 18.9c1.7 0 3.2.6 4.4 1.7l3.3-3.3C29.9 15.2 27.1 14 24 14c-4.7 0-8.8-2.2-11.2 5.9l4.8 3.1c.9-2.9 3.6-5 6.8-5z"/></g></svg>
+                            <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">Google</span>
+                        </div>
+                        <div class="flex items-center gap-1 md:gap-2 flex-shrink-0 whitespace-nowrap">
+                            <svg class="h-5 w-5 md:h-8 md:w-8" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#F9A825"/><path d="M24 12l6 12h-12l6-12z" fill="#fff"/><circle cx="24" cy="28" r="4" fill="#fff"/></svg>
+                            <span class="text-black font-semibold text-xs md:text-base whitespace-nowrap">SafariBookings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-2 text-xs md:text-sm text-black text-center">Trusted by travelers worldwide & featured on top review platforms</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 md:py-28 relative overflow-hidden bg-gradient-to-br from-amber-50 via-white to-amber-100">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-10" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+        </div>
+        
+        <div class="relative z-10">
+        <div class="container mx-auto px-6">
+                <!-- About Us Title -->
+                <h2 class="text-5xl md:text-6xl font-extrabold text-black text-center mb-4 tracking-tight drop-shadow-lg">About Us</h2>
+                <!-- Header Section -->
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-black mb-6 tracking-tight">Our Story</h2>
+                    <p class="text-xl text-black max-w-3xl mx-auto leading-relaxed">
+                        Born from a deep love for Kenya's wild beauty and a desire to share authentic experiences, 
+                        Zawadi Travellers has been crafting unforgettable safari adventures since 2008.
+                    </p>
+                    </div>
+
+                <!-- Main Content Grid -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                    <!-- Left Column - Story -->
+                    <div class="space-y-8">
+                        <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-amber/20">
+                            <h3 class="text-2xl font-bold text-black mb-4 flex items-center">
+                                <i class="fas fa-heart text-amber-500 mr-3"></i>
+                                Our Mission
+                            </h3>
+                            <p class="text-black leading-relaxed mb-4">
+                                We believe every journey should be a story worth telling. Our mission is to connect you 
+                                to the heart of Kenya—its wild beauty, vibrant cultures, and unforgettable people. 
+                                We craft each adventure with care, integrity, and a deep respect for nature and community.
+                            </p>
+                            <p class="text-black leading-relaxed">
+                                From the vast savannahs of the Maasai Mara to the pristine beaches of the coast, 
+                                we're your gateway to authentic Kenyan experiences that transform travelers into storytellers.
+                            </p>
+                </div>
+
+                        <div class="bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl p-8 shadow-xl border border-amber/30">
+                            <h3 class="text-2xl font-bold text-black mb-4 flex items-center">
+                                <i class="fas fa-users text-amber-500 mr-3"></i>
+                                Our Team
+                            </h3>
+                            <p class="text-black leading-relaxed mb-4">
+                                Our team of passionate Kenyan guides, wildlife experts, and cultural ambassadors 
+                                brings decades of combined experience. Each member shares our commitment to excellence, 
+                                safety, and authentic storytelling.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 text-sm">
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-amber-500 mr-2"></i>
+                                    <span class="text-black">Local Maasai Guides</span>
+                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-amber-500 mr-2"></i>
+                                    <span class="text-black">Wildlife Experts</span>
+                    </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-amber-500 mr-2"></i>
+                                    <span class="text-black">Cultural Ambassadors</span>
+                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-amber-500 mr-2"></i>
+                                    <span class="text-black">Safety Specialists</span>
+                </div>
+                    </div>
+                </div>
+            </div>
+
+                    <!-- Right Column - Stats & Values -->
+                    <div class="space-y-8">
+                        <!-- Stats Cards -->
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                                <div class="text-3xl font-bold text-amber-600 mb-2">15+</div>
+                                <div class="text-black font-semibold">Years Experience</div>
+                                <div class="text-black text-sm">Since 2008</div>
+            </div>
+                            <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                                <div class="text-3xl font-bold text-amber-600 mb-2">5000+</div>
+                                <div class="text-black font-semibold">Happy Travelers</div>
+                                <div class="text-black text-sm">From 50+ Countries</div>
+                        </div>
+                            <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                                <div class="text-3xl font-bold text-amber-600 mb-2">100%</div>
+                                <div class="text-black font-semibold">Local Owned</div>
+                                <div class="text-black text-sm">Kenyan Company</div>
+                        </div>
+                            <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                                <div class="text-3xl font-bold text-amber-600 mb-2">4.9/5</div>
+                                <div class="text-black font-semibold">Guest Rating</div>
+                                <div class="text-black text-sm">Trusted by Travelers</div>
+                    </div>
+                </div>
+
+                        <!-- Values Section -->
+                        <div class="bg-gradient-to-br from-savannah/10 to-amber/10 rounded-2xl p-8 shadow-xl border border-amber/20">
+                            <h3 class="text-2xl font-bold text-black mb-6 text-center">Our Values</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-leaf text-amber-600"></i>
+                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-black mb-1">Environmental Stewardship</h4>
+                                        <p class="text-black text-sm">We protect the natural beauty that makes Kenya special through sustainable practices and conservation support.</p>
+                        </div>
+                        </div>
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-handshake text-amber-600"></i>
+                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-black mb-1">Community Partnership</h4>
+                                        <p class="text-black text-sm">We work closely with local communities, ensuring tourism benefits everyone and preserves cultural heritage.</p>
+                        </div>
+                        </div>
+                                <div class="flex items-start">
+                                    <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-shield-alt text-amber-600"></i>
+                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-black mb-1">Safety First</h4>
+                                        <p class="text-black text-sm">Your safety is our top priority, with certified guides, maintained vehicles, and comprehensive insurance.</p>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                        </div>
+                        </div>
+
+                <!-- Why Choose Us Section -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-amber/20 mb-12">
+                    <h3 class="text-3xl font-bold text-black mb-8 text-center">Why Travelers Choose Zawadi</h3>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="text-center group">
+                            <div class="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-map-marked-alt text-2xl text-amber-600"></i>
+                    </div>
+                            <h4 class="font-bold text-black mb-2">Local Expertise</h4>
+                            <p class="text-black text-sm">Born and raised in Kenya, our guides know every corner, every story, and every secret of the land.</p>
+                        </div>
+                        <div class="text-center group">
+                            <div class="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-heart text-2xl text-amber-600"></i>
+                        </div>
+                            <h4 class="font-bold text-black mb-2">Authentic Experiences</h4>
+                            <p class="text-black text-sm">We go beyond the tourist trail to show you the real Kenya—its people, culture, and natural wonders.</p>
+                    </div>
+                        <div class="text-center group">
+                            <div class="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fas fa-star text-2xl text-amber-600"></i>
+                        </div>
+                            <h4 class="font-bold text-black mb-2">Unmatched Quality</h4>
+                            <p class="text-black text-sm">From luxury accommodations to personalized service, we ensure every detail exceeds your expectations.</p>
+                        </div>
+                    </div>
+                        </div>
+
+                <!-- Call to Action -->
+                <div class="text-center">
+                    <div class="bg-gradient-to-r from-amber-400 to-amber-600 rounded-2xl p-8 md:p-12 shadow-2xl">
+                        <h3 class="text-3xl font-bold text-black mb-4">Ready to Start Your Kenyan Adventure?</h3>
+                        <p class="text-black text-lg mb-8 max-w-2xl mx-auto">
+                            Join thousands of travelers who have discovered the magic of Kenya with Zawadi Travellers. 
+                            Let us craft your perfect safari experience.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="#contact" class="bg-savannah text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-amber hover:text-black border-2 border-savannah transition-colors">
+                                <i class="fas fa-calendar-check mr-2"></i>
+                                Book Your Safari
+                            </a>
+                            <a href="#packages" class="bg-white text-black px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-amber hover:text-black border-2 border-white transition-colors">
+                                <i class="fas fa-map text-amber-600 mr-2"></i>
+                                View Packages
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safari Experiences Section -->
+    <section id="safaris" class="py-20 bg-gradient-to-br from-grass/10 to-sky/10">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-black mb-2 flex items-center justify-center gap-2">
+                    <span>Our Camp</span>
+                </h2>
+                <p class="text-xl text-black max-w-2xl mx-auto mb-2">
+                    Welcome to your home in the wild—where luxury, adventure, and nature blend seamlessly.
+                </p>
+                <p class="text-sm text-amber-700 max-w-xl mx-auto">Experience the heart of Kenya at our exclusive camp: luxury tents, gourmet dining, campfire stories, and unforgettable wildlife moments—all hosted by Maasai guides.</p>
+            </div>
+            
+            <!-- Camp Features Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-campground text-black text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-black mb-1 drop-shadow">Luxury Tents</h3>
+                    <p class="text-black text-sm mb-2 drop-shadow">Spacious, en-suite tents with private decks and stunning savannah views.</p>
+                    </div>
+                <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-utensils text-black text-xl"></i>
+                </div>
+                    <h3 class="font-bold text-lg text-black mb-1 drop-shadow">Gourmet Dining</h3>
+                    <p class="text-black text-sm mb-2 drop-shadow">Enjoy delicious meals in our open-air dining area, with local and international cuisine.</p>
+                    </div>
+                <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-fire text-black text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-black mb-1 drop-shadow">Campfire Stories</h3>
+                    <p class="text-black text-sm mb-2 drop-shadow">Share stories and stargaze by the fire—an authentic safari tradition every night.</p>
+                </div>
+                <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 text-center shadow-lg border border-amber/20 hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-compass text-black text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-black mb-1 drop-shadow">Adventure Activities</h3>
+                    <p class="text-black text-sm mb-2 drop-shadow">Guided bush walks, wildlife drives, Maasai cultural visits, and more adventures await.</p>
+                    </div>
+                </div>
+            <!-- Camp Hero Image -->
+            <div class="mb-12 flex justify-center">
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-amber/30 max-w-4xl w-full">
+                    <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1200&q=80" alt="Zawadi Camp Hero" class="w-full h-80 object-cover" />
+                    </div>
+                    </div>
+            <!-- View More Button -->
+            <div class="flex justify-center">
+                <a href="#about" class="bg-amber text-black px-10 py-4 rounded-xl font-bold text-lg shadow-lg border-2 border-amber hover:bg-yellow-400 hover:text-black transition-colors">View More & Explore the Camp</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Tour Packages Section (after Destinations) -->
+    <section id="packages" class="py-24 md:py-28 bg-[#f8f6f2]">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 md:mb-10 text-black">Bookings</h2>
+        <p class="text-lg md:text-xl text-center text-black mb-12 max-w-2xl mx-auto">Choose your adventure: every package includes immersive wildlife, authentic Maasai hospitality, and unforgettable nights at our luxury camp. Ready to make memories?</p>
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+          <!-- Classic Big Five Adventure -->
+          <div class="relative bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl shadow-xl border border-amber/30 overflow-hidden flex flex-col items-center text-center group hover:scale-105 transition-transform">
+            <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=600&q=80" alt="Big Five Adventure" class="w-full h-40 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-savannah/70 via-transparent to-transparent group-hover:from-amber/80 transition-all"></div>
+            <div class="absolute top-4 left-4 bg-amber-400/90 rounded-full p-2 shadow-lg">
+              <i class="fas fa-paw text-black text-xl"></i>
+          </div>
+            <div class="relative z-10 p-6 flex-1 flex flex-col items-center">
+              <h3 class="font-bold text-xl text-black mb-2 drop-shadow">Classic Big Five Adventure</h3>
+              <p class="text-black text-sm mb-3 drop-shadow">Thrilling game drives in Maasai Mara, sundowners, bush breakfast, and all-inclusive luxury camp stay.</p>
+              <ul class="text-xs text-black mb-4 space-y-1 text-left">
+                <li><i class="fas fa-campground text-amber-500 mr-2"></i>Stay at our signature camp</li>
+                <li><i class="fas fa-binoculars text-amber-500 mr-2"></i>Big Five game drives</li>
+                <li><i class="fas fa-sun text-amber-500 mr-2"></i>Sundowners & bush breakfast</li>
+              </ul>
+              <a href="#contact" class="mt-auto bg-amber text-black px-6 py-2 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-base">Start Your Adventure</a>
+          </div>
+          </div>
+          <!-- Family Safari Escape -->
+          <div class="relative bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl shadow-xl border border-amber/30 overflow-hidden flex flex-col items-center text-center group hover:scale-105 transition-transform">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="Family Safari" class="w-full h-40 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-grass/60 via-transparent to-transparent group-hover:from-amber/80 transition-all"></div>
+            <div class="absolute top-4 left-4 bg-amber-400/90 rounded-full p-2 shadow-lg">
+              <i class="fas fa-children text-black text-xl"></i>
+        </div>
+            <div class="relative z-10 p-6 flex-1 flex flex-col items-center">
+              <h3 class="font-bold text-xl text-black mb-2 drop-shadow">Family Safari Escape</h3>
+              <p class="text-black text-sm mb-3 drop-shadow">Kid-friendly activities, nature walks, Maasai storytelling, and a spacious family tent at camp.</p>
+              <ul class="text-xs text-black mb-4 space-y-1 text-left">
+                <li><i class="fas fa-campground text-amber-500 mr-2"></i>Family tent at camp</li>
+                <li><i class="fas fa-child text-amber-500 mr-2"></i>Kids' activities & nature walks</li>
+                <li><i class="fas fa-fire text-amber-500 mr-2"></i>Maasai storytelling by the fire</li>
+              </ul>
+              <a href="#contact" class="mt-auto bg-amber text-black px-6 py-2 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-base">See Family Package</a>
+      </div>
+          </div>
+          <!-- Romantic Safari Retreat -->
+          <div class="relative bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl shadow-xl border border-amber/30 overflow-hidden flex flex-col items-center text-center group hover:scale-105 transition-transform">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Romantic Safari" class="w-full h-40 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-sunset/60 via-transparent to-transparent group-hover:from-amber/80 transition-all"></div>
+            <div class="absolute top-4 left-4 bg-amber-400/90 rounded-full p-2 shadow-lg">
+              <i class="fas fa-heart text-black text-xl"></i>
+            </div>
+            <div class="relative z-10 p-6 flex-1 flex flex-col items-center">
+              <h3 class="font-bold text-xl text-black mb-2 drop-shadow">Romantic Safari Retreat</h3>
+              <p class="text-black text-sm mb-3 drop-shadow">Private tent, candlelit bush dinner, couples' game drive, and sunset moments at camp.</p>
+              <ul class="text-xs text-black mb-4 space-y-1 text-left">
+                <li><i class="fas fa-campground text-amber-500 mr-2"></i>Private luxury tent</li>
+                <li><i class="fas fa-wine-glass text-amber-500 mr-2"></i>Candlelit bush dinner</li>
+                <li><i class="fas fa-sunset text-amber-500 mr-2"></i>Sunset game drive</li>
+              </ul>
+              <a href="#contact" class="mt-auto bg-amber text-black px-6 py-2 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-base">See Romantic Escape</a>
+            </div>
+          </div>
+          <!-- Photographer's Dream Safari -->
+          <div class="relative bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl shadow-xl border border-amber/30 overflow-hidden flex flex-col items-center text-center group hover:scale-105 transition-transform md:col-span-1 md:hidden">
+            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Photographer Safari" class="w-full h-40 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-sky/60 via-transparent to-transparent group-hover:from-amber/80 transition-all"></div>
+            <div class="absolute top-4 left-4 bg-amber-400/90 rounded-full p-2 shadow-lg">
+              <i class="fas fa-camera-retro text-black text-xl"></i>
+            </div>
+            <div class="relative z-10 p-6 flex-1 flex flex-col items-center">
+              <h3 class="font-bold text-xl text-black mb-2 drop-shadow">Photographer's Dream Safari</h3>
+              <p class="text-black text-sm mb-3 drop-shadow">Guided photo tours, exclusive wildlife viewing, and editing sessions at camp.</p>
+              <ul class="text-xs text-black mb-4 space-y-1 text-left">
+                <li><i class="fas fa-campground text-amber-500 mr-2"></i>Camp stay with editing lounge</li>
+                <li><i class="fas fa-camera text-amber-500 mr-2"></i>Guided photo drives</li>
+                <li><i class="fas fa-binoculars text-amber-500 mr-2"></i>Exclusive wildlife access</li>
+              </ul>
+              <a href="#contact" class="mt-auto bg-amber text-black px-6 py-2 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-base">See Photo Safari</a>
+            </div>
+          </div>
+          <!-- Cultural & Wildlife Immersion -->
+          <div class="relative bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl shadow-xl border border-amber/30 overflow-hidden flex flex-col items-center text-center group hover:scale-105 transition-transform md:col-span-1 md:hidden">
+            <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=600&q=80" alt="Cultural Safari" class="w-full h-40 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-grass/60 via-transparent to-transparent group-hover:from-amber/80 transition-all"></div>
+            <div class="absolute top-4 left-4 bg-amber-400/90 rounded-full p-2 shadow-lg">
+              <i class="fas fa-users text-black text-xl"></i>
+            </div>
+            <div class="relative z-10 p-6 flex-1 flex flex-col items-center">
+              <h3 class="font-bold text-xl text-black mb-2 drop-shadow">Cultural & Wildlife Immersion</h3>
+              <p class="text-black text-sm mb-3 drop-shadow">Maasai village visit, guided walks, wildlife drives, and authentic camp experiences.</p>
+              <ul class="text-xs text-black mb-4 space-y-1 text-left">
+                <li><i class="fas fa-campground text-amber-500 mr-2"></i>Camp stay with Maasai hosts</li>
+                <li><i class="fas fa-users text-amber-500 mr-2"></i>Village & culture tour</li>
+                <li><i class="fas fa-hiking text-amber-500 mr-2"></i>Guided bush walks</li>
+              </ul>
+              <a href="#contact" class="mt-auto bg-amber text-black px-6 py-2 rounded-lg font-bold hover:bg-yellow-400 hover:text-black transition-colors shadow-lg border-2 border-amber text-base">See Cultural Safari</a>
+            </div>
+          </div>
+        </div>
+        <!-- Section-level CTA and View More Button -->
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6 mt-4 md:mt-8">
+          <a href="#contact" class="bg-savannah text-white px-10 py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-amber hover:text-black border-2 border-amber transition-colors mb-4 md:mb-0">Plan My Safari Now</a>
+          <a href="#contact" class="bg-amber text-black px-10 py-4 rounded-xl font-bold text-lg shadow-lg border-2 border-amber hover:bg-yellow-400 hover:text-black transition-colors">View More Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vehicles Section (after Tour Packages) -->
+    <section id="vehicles" class="py-24 md:py-28 bg-[#f8f6f2]">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 md:mb-10 text-black">Vehicles</h2>
+        <p class="text-lg md:text-xl text-center text-black mb-12 max-w-2xl mx-auto">Travel in comfort, safety, and style. Our professional fleet is maintained to the highest standards and tailored for the ultimate safari experience—wherever your adventure takes you.</p>
+        <!-- Featured Vehicle -->
+        <div class="flex justify-center">
+            <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-amber/20 max-w-2xl">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-shuttle-van text-black text-xl"></i>
+            </div>
+                <h3 class="font-bold text-lg text-black">Safari Van</h3>
+                            </div>
+                            </div>
+        <!-- View More Button -->
+        <div class="flex justify-center mt-8">
+          <button id="showFleetBtn" class="bg-amber text-black px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-yellow-400 hover:text-black border-2 border-amber transition-colors">View More Vehicles</button>
+                        </div>
+        <!-- Hidden Fleet (revealed on button click) -->
+        <div id="fleetGrid" class="hidden mt-10 grid md:grid-cols-4 gap-8 justify-center">
+          <!-- 4x4 Land Cruiser -->
+          <div class="relative group cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="4x4 Land Cruiser" class="w-full h-56 object-cover rounded-2xl shadow-xl border border-amber/20" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex flex-col justify-end p-6">
+              <div class="bg-white/90 rounded-xl p-4 shadow-lg">
+                <div class="flex items-center mb-2">
+                  <span class="bg-amber-400/90 rounded-full p-2 shadow-lg mr-3">
+                    <i class="fas fa-car-side text-black text-xl"></i>
+                  </span>
+                  <h3 class="font-bold text-lg text-black">4x4 Land Cruiser</h3>
+                    </div>
+                <ul class="text-black text-xs mb-2 space-y-1">
+                  <li><i class="fas fa-mountain text-amber-500 mr-2"></i>Ultimate off-road capability</li>
+                  <li><i class="fas fa-eye text-amber-500 mr-2"></i>Pop-up roof, large windows</li>
+                  <li><i class="fas fa-users text-amber-500 mr-2"></i>6-7 guests, extra legroom</li>
+                  <li><i class="fas fa-shield-alt text-amber-500 mr-2"></i>Enhanced safety features</li>
+                </ul>
+                        </div>
+                    </div>
+                </div>
+          <!-- Open-Top Jeep -->
+          <div class="relative group cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Open-Top Jeep" class="w-full h-56 object-cover rounded-2xl shadow-xl border border-amber/20" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex flex-col justify-end p-6">
+              <div class="bg-white/90 rounded-xl p-4 shadow-lg">
+                <div class="flex items-center mb-2">
+                  <span class="bg-amber-400/90 rounded-full p-2 shadow-lg mr-3">
+                    <i class="fas fa-jeep text-black text-xl"></i>
+                  </span>
+                  <h3 class="font-bold text-lg text-black">Open-Top Jeep</h3>
+                </div>
+                <ul class="text-black text-xs mb-2 space-y-1">
+                  <li><i class="fas fa-crown text-amber-500 mr-2"></i>Premium comfort & luxury</li>
+                  <li><i class="fas fa-eye text-amber-500 mr-2"></i>360° viewing windows</li>
+                  <li><i class="fas fa-users text-amber-500 mr-2"></i>4-6 guests maximum</li>
+                  <li><i class="fas fa-concierge-bell text-amber-500 mr-2"></i>Personal butler service</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- Executive Minibus -->
+          <div class="relative group cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=600&q=80" alt="Executive Minibus" class="w-full h-56 object-cover rounded-2xl shadow-xl border border-amber/20" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex flex-col justify-end p-6">
+              <div class="bg-white/90 rounded-xl p-4 shadow-lg">
+                <div class="flex items-center mb-2">
+                  <span class="bg-amber-400/90 rounded-full p-2 shadow-lg mr-3">
+                    <i class="fas fa-bus text-black text-xl"></i>
+                  </span>
+                  <h3 class="font-bold text-lg text-black">Executive Minibus</h3>
+                </div>
+                <ul class="text-black text-xs mb-2 space-y-1">
+                  <li><i class="fas fa-users text-amber-500 mr-1"></i>Up to 12 guests</li>
+                  <li><i class="fas fa-snowflake text-amber-500 mr-1"></i>Air-conditioned comfort</li>
+                  <li><i class="fas fa-wifi text-amber-500 mr-1"></i>WiFi & charging ports</li>
+                  <li><i class="fas fa-shield-alt text-amber-500 mr-1"></i>Professional driver</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- Luxury Transfer SUV -->
+          <div class="relative group cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Luxury Transfer SUV" class="w-full h-56 object-cover rounded-2xl shadow-xl border border-amber/20" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex flex-col justify-end p-6">
+              <div class="bg-white/90 rounded-xl p-4 shadow-lg">
+                <div class="flex items-center mb-2">
+                  <span class="bg-amber-400/90 rounded-full p-2 shadow-lg mr-3">
+                    <i class="fas fa-suv text-black text-xl"></i>
+                  </span>
+                  <h3 class="font-bold text-lg text-black">Luxury Transfer SUV</h3>
+                </div>
+                <ul class="text-black text-xs mb-2 space-y-1">
+                  <li><i class="fas fa-user-tie text-amber-500 mr-2"></i>Private airport transfers</li>
+                  <li><i class="fas fa-leaf text-amber-500 mr-2"></i>Quiet, smooth ride</li>
+                  <li><i class="fas fa-snowflake text-amber-500 mr-2"></i>Premium comfort</li>
+                  <li><i class="fas fa-wifi text-amber-500 mr-2"></i>WiFi & refreshments</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script>
+          document.addEventListener('DOMContentLoaded', function() {
+            const btn = document.getElementById('showFleetBtn');
+            const grid = document.getElementById('fleetGrid');
+            btn.addEventListener('click', function() {
+              grid.classList.remove('hidden');
+              btn.style.display = 'none';
+            });
+          });
+        </script>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-black mb-4">What Our Travelers Say</h2>
+                <p class="text-xl text-black">
+                    Hear from our guests who have experienced the magic of Kenya with us.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gradient-to-br from-amber/5 to-savannah/5 rounded-xl p-8 border border-amber/20">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-black mb-6">
+                        "The Masai Mara safari was beyond our wildest dreams! Our guide knew exactly where to find the lions, 
+                        and we witnessed the Great Migration. An experience we'll never forget."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-savannah rounded-full flex items-center justify-center text-amber font-semibold mr-4">
+                            SM
+                        </div>
+                        <div>
+                            <div class="font-semibold text-black">Sarah & Mike</div>
+                            <div class="text-black text-sm">From USA</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gradient-to-br from-amber/5 to-savannah/5 rounded-xl p-8 border border-amber/20">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-black mb-6">
+                        "Amboseli was magical! Watching elephants with Mount Kilimanjaro in the background was surreal. 
+                        Our guide was incredibly knowledgeable about the wildlife and local culture."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-earth rounded-full flex items-center justify-center text-amber font-semibold mr-4">
+                            DJ
+                        </div>
+                        <div>
+                            <div class="font-semibold text-black">David Johnson</div>
+                            <div class="text-black text-sm">From UK</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gradient-to-br from-amber/5 to-savannah/5 rounded-xl p-8 border border-amber/20">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-black mb-6">
+                        "The cultural safari was eye-opening. Meeting the Maasai people and learning about their traditions 
+                        was as incredible as the wildlife. Zawadi made everything seamless and authentic."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-grass rounded-full flex items-center justify-center text-amber font-semibold mr-4">
+                            EL
+                        </div>
+                        <div>
+                            <div class="font-semibold text-black">Emma Lewis</div>
+                            <div class="text-black text-sm">From Australia</div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faqs" class="py-24 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-black mb-6 tracking-tight">Frequently Asked Questions</h2>
+                <p class="text-xl text-black max-w-3xl mx-auto">
+                    Find answers to common questions about our safari experiences and services.
+                </p>
+            </div>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- FAQ Item 1 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(1)">
+                            <h3 class="text-lg font-semibold text-black">What's the best time to visit Kenya for a safari?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-1"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-1">
+                            <p class="text-black leading-relaxed">
+                                The best time for wildlife viewing is during the dry seasons: January to March and July to October. 
+                                The Great Migration typically occurs from July to October in the Maasai Mara. However, Kenya offers 
+                                excellent wildlife viewing year-round, with each season offering unique experiences.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(2)">
+                            <h3 class="text-lg font-semibold text-black">What should I pack for my safari?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-2"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-2">
+                            <p class="text-black leading-relaxed">
+                                Pack lightweight, neutral-colored clothing, comfortable walking shoes, a hat, sunscreen, binoculars, 
+                                and a camera. We provide detailed packing lists for each safari type. Don't forget your sense of 
+                                adventure and curiosity!
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(3)">
+                            <h3 class="text-lg font-semibold text-black">Are your safaris suitable for families with children?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-3"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-3">
+                            <p class="text-black leading-relaxed">
+                                Absolutely! We offer family-friendly safaris with special activities for children, including nature walks, 
+                                Maasai storytelling, and educational wildlife experiences. Our guides are experienced with families 
+                                and ensure everyone has a memorable experience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(4)">
+                            <h3 class="text-lg font-semibold text-black">What's included in your safari packages?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-4"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-4">
+                            <p class="text-black leading-relaxed">
+                                Our packages include accommodation, all meals, game drives, park fees, transportation, professional guides, 
+                                and airport transfers. We also provide 24/7 support throughout your journey. Optional activities 
+                                like hot air balloon rides can be added.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 5 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(5)">
+                            <h3 class="text-lg font-semibold text-black">How far in advance should I book my safari?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-5"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-5">
+                            <p class="text-black leading-relaxed">
+                                We recommend booking 6-12 months in advance, especially for peak season (July-October) and popular 
+                                destinations. However, we can often accommodate last-minute bookings depending on availability.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 6 -->
+                    <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                        <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-100 transition-colors" onclick="toggleFAQ(6)">
+                            <h3 class="text-lg font-semibold text-black">Is it safe to travel to Kenya?</h3>
+                            <i class="fas fa-chevron-down text-amber-400 transition-transform" id="icon-6"></i>
+                        </button>
+                        <div class="px-6 pb-4 hidden" id="faq-6">
+                            <p class="text-black leading-relaxed">
+                                Yes, Kenya is a safe destination for tourists. We prioritize your safety with certified guides, 
+                                well-maintained vehicles, and comprehensive insurance. We stay updated on travel advisories and 
+                                ensure all our experiences meet the highest safety standards.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact CTA -->
+            <div class="text-center mt-12">
+                <p class="text-lg text-black mb-6">Still have questions? We're here to help!</p>
+                <a href="#contact" class="bg-amber-400 text-black px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-amber-300 transition-colors inline-flex items-center">
+                    Contact Us
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Dynamic navbar text color based on scroll position
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const navLinks = document.querySelectorAll('header nav a');
+            const logoIcon = document.querySelector('header .fas.fa-lion');
+            const logoText = document.querySelector('header h1');
+            const mobileBtn = document.querySelector('#mobile-menu-btn i');
+            
+            // Get hero section height
+            const heroSection = document.querySelector('#home');
+            const heroHeight = heroSection ? heroSection.offsetHeight : 600;
+            
+            if (window.scrollY < heroHeight - 100) {
+                // Over hero section - dark background with white text
+                header.classList.add('bg-black/80', 'backdrop-blur-sm');
+                header.classList.remove('bg-white/95');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-black');
+                    link.classList.add('text-white');
+                });
+                if (logoIcon) {
+                    logoIcon.classList.remove('text-black');
+                    logoIcon.classList.add('text-white');
+                }
+                if (logoText) {
+                    logoText.classList.remove('text-black');
+                    logoText.classList.add('text-white');
+                }
+                if (mobileBtn) {
+                    mobileBtn.classList.remove('text-black');
+                    mobileBtn.classList.add('text-white');
+                }
+            } else {
+                // Over other sections - light background with black text
+                header.classList.remove('bg-black/80');
+                header.classList.add('bg-white/95', 'backdrop-blur-sm');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-black');
+                });
+                if (logoIcon) {
+                    logoIcon.classList.remove('text-white');
+                    logoIcon.classList.add('text-black');
+                }
+                if (logoText) {
+                    logoText.classList.remove('text-white');
+                    logoText.classList.add('text-black');
+                }
+                if (mobileBtn) {
+                    mobileBtn.classList.remove('text-white');
+                    mobileBtn.classList.add('text-black');
+                }
+            }
+        });
+
+        // FAQ accordion functionality
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    </script>
+
+    <!-- Contact Info Section -->
+    <section id="contact" class="py-24 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-black mb-6 tracking-tight">Get In Touch</h2>
+                <p class="text-xl text-black max-w-3xl mx-auto">
+                    Ready to start your Kenyan adventure? Contact us today and let's plan your perfect safari experience.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="bg-gradient-to-br from-amber-100 via-white to-amber-50 rounded-2xl p-8 shadow-xl border border-amber/20">
+                        <h3 class="text-2xl font-bold text-black mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-phone text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-black mb-1">Phone</h4>
+                                    <p class="text-black">+254 700 123 456</p>
+                                    <p class="text-black text-sm">Mon-Fri: 8AM-6PM EAT</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-envelope text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-black mb-1">Email</h4>
+                                    <p class="text-black">info@zawaditravellers.co.ke</p>
+                                    <p class="text-black text-sm">We respond within 24 hours</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-black mb-1">Office</h4>
+                                    <p class="text-black">Nairobi, Kenya</p>
+                                    <p class="text-black text-sm">Main office in the heart of the city</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-amber/20">
+                        <h3 class="text-2xl font-bold text-black mb-6">Follow Our Adventures</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <a href="#" class="flex items-center p-4 bg-amber-100 rounded-xl hover:bg-amber-200 transition-colors">
+                                <i class="fab fa-facebook text-2xl text-amber-600 mr-3"></i>
+                                <span class="font-semibold text-black">Facebook</span>
+                            </a>
+                            <a href="#" class="flex items-center p-4 bg-amber-100 rounded-xl hover:bg-amber-200 transition-colors">
+                                <i class="fab fa-instagram text-2xl text-amber-600 mr-3"></i>
+                                <span class="font-semibold text-black">Instagram</span>
+                            </a>
+                            <a href="#" class="flex items-center p-4 bg-amber-100 rounded-xl hover:bg-amber-200 transition-colors">
+                                <i class="fab fa-twitter text-2xl text-amber-600 mr-3"></i>
+                                <span class="font-semibold text-black">Twitter</span>
+                            </a>
+                            <a href="#" class="flex items-center p-4 bg-amber-100 rounded-xl hover:bg-amber-200 transition-colors">
+                                <i class="fab fa-youtube text-2xl text-amber-600 mr-3"></i>
+                                <span class="font-semibold text-black">YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-gradient-to-br from-savannah/10 to-amber/10 rounded-2xl p-8 shadow-xl border border-amber/20">
+                    <h3 class="text-2xl font-bold text-black mb-6">Send Us a Message</h3>
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-black font-semibold mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                            </div>
+                            <div>
+                                <label class="block text-black font-semibold mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-black font-semibold mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                            </div>
+                            <div>
+                                <label class="block text-black font-semibold mb-2">Phone (Optional)</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-black font-semibold mb-2">Safari Type</label>
+                            <select class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="">Select a safari type</option>
+                                <option value="big-five">Big Five Adventure</option>
+                                <option value="family">Family Safari</option>
+                                <option value="romantic">Romantic Retreat</option>
+                                <option value="photography">Photography Safari</option>
+                                <option value="cultural">Cultural Safari</option>
+                                <option value="custom">Custom Safari</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-black font-semibold mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-amber/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Tell us about your dream safari..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-amber text-black py-4 rounded-xl font-bold text-lg shadow-lg hover:bg-yellow-400 hover:text-black border-2 border-amber transition-colors">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-savannah text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-lion text-3xl text-amber mr-3"></i>
+                        <h3 class="text-2xl font-bold">Zawadi Travellers</h3>
+                    </div>
+                    <p class="text-amber-100 mb-4">
+                        Your trusted partner for authentic Kenyan safari experiences. Discover the magic of Africa 
+                        with local experts who know the land, wildlife, and culture intimately.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-amber-100 hover:text-amber transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-amber-100 hover:text-amber transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-amber-100 hover:text-amber transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-amber-100 hover:text-amber transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-amber">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-amber-100 hover:text-amber transition-colors">Home</a></li>
+                        <li><a href="#safaris" class="text-amber-100 hover:text-amber transition-colors">Safaris</a></li>
+                        <li><a href="#destinations" class="text-amber-100 hover:text-amber transition-colors">Destinations</a></li>
+                        <li><a href="#about" class="text-amber-100 hover:text-amber transition-colors">About Us</a></li>
+                        <li><a href="#testimonials" class="text-amber-100 hover:text-amber transition-colors">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-amber">Contact Us</h4>
+                    <div class="space-y-2 text-amber-100">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-amber"></i>
+                            <span>+254 700 123 456</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-amber"></i>
+                            <span>info@zawaditravellers.co.ke</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-amber"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock mr-2 text-amber"></i>
+                            <span>Mon-Fri: 8AM-6PM EAT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-amber/30 mt-8 pt-8 text-center text-amber-100">
+                <p>&copy; 2024 Zawadi Travellers. All rights reserved. | Proudly Kenyan</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 
